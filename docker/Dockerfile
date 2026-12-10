@@ -1,7 +1,7 @@
 # Global variables
 ARG ALPINE_VERSION="3.25.0" \
-    IMAGE_VERSION="1.0.11" \
-    PIMSYNC_VERSION="0.7.1"
+    IMAGE_VERSION="1.0.12" \
+    PIMSYNC_VERSION="0.7.2"
 
 # -----------------------------------------------------------------------------------------------
 
