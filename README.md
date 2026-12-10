@@ -379,18 +379,23 @@ Feel free to create a PR with your changes and I will merge it, if it's ok.
 
 ## Versions
 
+**1.0.11 - 10.12.2026:**<br>
+
+* Pimsync update to version 0.7.1
+* Alpine update to version 3.25.0
+
+**Current Versions:**<br>
+
+* Pimsync 0.7.1
+* Alpine 3.25.0
+
+<details>
+<summary>Old Version History</summary><br>
+
 **1.0.10 - 20.11.2026:**<br>
 
 * Pimsync update to version 0.7.0
 * Alpine update to version 3.24.4
-
-**Current Versions:**<br>
-
-* Pimsync 0.7.0
-* Alpine 3.24.4
-
-<details>
-<summary>Old Version History</summary><br>
 
 **1.0.9 - 10.09.2026:**<br>
 
